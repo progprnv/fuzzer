@@ -1,0 +1,8 @@
+# Example subdomains for testing
+# Replace with your actual subdomains
+
+api.example.com
+admin.example.com
+dev.example.com
+staging.example.com
+test.example.com
